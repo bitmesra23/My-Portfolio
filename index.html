@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Software Engineer</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366f1',
+            secondary: '#8b5cf6'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-900 text-gray-100 min-h-screen transition-colors duration-300">
+
+  <custom-navbar></custom-navbar>
+
+  <main class="container mx-auto px-4 py-8">
+
+    <!-- ================= HERO ================= -->
+    <section class="flex flex-col md:flex-row items-center justify-between py-12">
+      <div class="md:w-1/2 mb-8 md:mb-0">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Ashish Anand</h1>
+        <h2 id="typing-text"
+          class="text-2xl md:text-3xl font-semibold mb-6 text-secondary">
+        </h2>
+          I build digital experiences that matter. Passionate about clean code,
+          AI/ML, Deep Learning, and solving real-world problems.
+        </p>
+        <div class="flex space-x-4">
+          <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-lg">Contact Me</a>
+          <a href="#projects" class="border border-primary text-primary px-6 py-3 rounded-lg">View Projects</a>
+        </div>
+      </div>
+
+      <div class="md:w-1/2 flex justify-center">
+        <div class="relative w-64 h-64">
+          <div class="absolute inset-0 bg-primary rounded-full opacity-20 blur-xl"></div>
+          <img src="https://huggingface.co/spaces/Ashish1029/codevoyager-portfolio-dark-edition/resolve/main/images/Ashish%20Anand.png"
+               class="relative rounded-full border-4 border-primary object-cover w-full h-full" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="py-16">
+      <h2 class="text-3xl font-bold text-center mb-12">My Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+          <img class="h-48 w-full object-cover"
+               src="https://huggingface.co/spaces/Ashish1029/codevoyager-portfolio-dark-edition/resolve/main/images/3d-rendering-biorobots-concept.jpg" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Speech-to-Text Summarizer</h3>
+            <p class="text-gray-300 mt-2">AI system converting speech into summarized text.</p>
+            <a target="_blank" rel="noopener noreferrer"
+            href="https://github.com/bitmesra23/speech_to_text_summarizer" class="text-secondary">Source Code</a>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+          <img class="h-48 w-full object-cover"
+               src="https://huggingface.co/spaces/Ashish1029/codevoyager-portfolio-dark-edition/resolve/main/images/1_3Q_vcbjL3v3rmKr8QJhcYg.jpg" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">AI Resume Evaluator</h3>
+            <p class="text-gray-300 mt-2">AI-based resume screening platform.</p>
+            <a target="_blank" rel="noopener noreferrer"
+            href="https://github.com/bitmesra23/AI-Powered-Resume-Evaluator" class="text-secondary">Source Code</a>
+          </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+          <img class="h-48 w-full object-cover"
+               src="https://huggingface.co/spaces/Ashish1029/codevoyager-portfolio-dark-edition/resolve/main/images/dataset-card.jpg" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Movie Genre Predictor</h3>
+            <p class="text-gray-300 mt-2">Predicts movie genre using NLP & Deep Learning.</p>
+            <a target="_blank" rel="noopener noreferrer"
+            href="https://github.com/bitmesra23/movie-genre-predictor" class="text-secondary">Source Code</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-16">
+      <h2 class="text-3xl font-bold text-center mb-12">Get In Touch</h2>
+      <div class="flex flex-col md:flex-row gap-8">
+
+        <!-- Contact Info -->
+        <div class="md:w-1/2">
+          <h3 class="text-2xl font-semibold mb-4">Contact Information</h3>
+          <p class="text-gray-300 mb-6">
+            Feel free to reach out if you're looking for a developer, have a question, or just want to connect.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-center">
+              <i data-feather="mail" class="mr-4 text-primary"></i>
+              <span>ashishanand09052003@gmail.com</span>
+            </div>
+            <div class="flex items-center">
+              <i data-feather="phone" class="mr-4 text-primary"></i>
+              <span>+91 7488023787</span>
+            </div>
+            <div class="flex items-center">
+              <i data-feather="map-pin" class="mr-4 text-primary"></i>
+              <span>Rukanpura, Bailey Road, Patna(800014)</span>
+            </div>
+          </div>
+          <div class="mt-8">
+            <h4 class="text-xl font-semibold mb-4">Follow Me</h4>
+            <div class="flex space-x-4">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/bitmesra23" class="text-gray-300 hover:text-primary">
+                <i data-feather="github"></i>
+              </a>
+              <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ashish-anand-a03542380/" class="text-gray-300 hover:text-primary">
+                <i data-feather="linkedin"></i>
+              </a>
+              <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/ashish__anand_09" class="text-gray-300 hover:text-primary">
+                <i data-feather="instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="md:w-1/2">
+          <form class="space-y-4" action="https://formspree.io/f/mrbnjjer" method="POST">
+            <div>
+              <label for="name" class="block mb-2">Name</label>
+              <input type="text" name="name" id="name" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+            </div>
+            <div>
+              <label for="email" class="block mb-2">Email</label>
+              <input type="email" name="email" id="email" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required>
+            </div>
+            <div>
+              <label for="subject" class="block mb-2">Subject</label>
+              <input type="text" name="subject" id="subject" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+            </div>
+            <div>
+              <label for="message" class="block mb-2">Message</label>
+              <textarea name="message" id="message" rows="5" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" required></textarea>
+            </div>
+            <button type="submit" class="bg-primary hover:bg-primary-600 text-white px-6 py-3 rounded-lg font-medium w-full">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <custom-footer></custom-footer>
+
+  <!-- ================= AI CHATBOT ================= -->
+  <div id="chatbot" class="fixed bottom-6 right-6 z-50">
+    <button id="chatbot-toggle" class="bg-primary text-white w-14 h-14 rounded-full shadow-lg">💬</button>
+
+    <div id="chatbot-window" class="hidden mt-4 w-80 bg-gray-800 rounded-xl shadow-xl">
+      <div class="bg-primary px-4 py-3 flex justify-between">
+        <span>Ashish AI Assistant</span>
+        <button id="chatbot-close">✖</button>
+      </div>
+
+      <div id="chatbot-messages" class="h-72 overflow-y-auto p-4 text-sm"></div>
+
+      <div class="px-3 pb-2 flex flex-wrap gap-2">
+        <button class="quick-btn">What skills do you have?</button>
+        <button class="quick-btn">Tell me about your projects</button>
+        <button class="quick-btn">Are you a fresher?</button>
+        <button class="quick-btn">What roles are you looking for?</button>
+        <button class="quick-btn">How can I contact you?</button>
+      </div>
+
+      <div class="border-t p-3 flex gap-2">
+        <input id="chatbot-input" class="flex-1 bg-gray-700 px-3 py-2 rounded" placeholder="Ask me..." />
+        <button id="chatbot-send" class="bg-primary px-4 py-2 rounded">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    feather.replace();
+
+    const toggle = document.getElementById('chatbot-toggle');
+    const win = document.getElementById('chatbot-window');
+    const close = document.getElementById('chatbot-close');
+    const msgs = document.getElementById('chatbot-messages');
+    const input = document.getElementById('chatbot-input');
+    const send = document.getElementById('chatbot-send');
+
+    let history = [];
+
+    toggle.onclick = () => win.classList.toggle('hidden');
+    close.onclick = () => win.classList.add('hidden');
+
+    function add(text, user=false) {
+      const d = document.createElement('div');
+      d.className = user ? 'text-right bg-primary p-2 rounded mb-2' : 'bg-gray-700 p-2 rounded mb-2';
+      d.innerText = text;
+      msgs.appendChild(d);
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+
+    add('Hi 👋 How can I help you?');
+
+    send.onclick = async () => {
+      if (!input.value) return;
+      const q = input.value;
+      add(q, true);
+      input.value = '';
+
+      try {
+        const res = await fetch('http://localhost:3000/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: q, history })
+        });
+        const data = await res.json();
+        add(data.reply);
+        history.push({ role: 'user', content: q });
+        history.push({ role: 'assistant', content: data.reply });
+      } catch {
+        add('Server error. Please try later.');
+      }
+    };
+
+    document.querySelectorAll('.quick-btn').forEach(b => {
+      b.onclick = () => {
+        input.value = b.innerText;
+        send.onclick();
+      }
+    });
+  </script>
+
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="script.js"></script>
+  <script>
+  const text = "Fresher Software Engineer";
+  const speed = 100;
+  const deleteSpeed = 70;
+  const pauseAfterType = 1200;
+  const pauseAfterDelete = 500;
+
+  let index = 0;
+  let isDeleting = false;
+
+  const element = document.getElementById("typing-text");
+
+  function typeEffect() {
+    if (!isDeleting) {
+      element.textContent = text.slice(0, index + 1);
+      index++;
+
+      if (index === text.length) {
+        setTimeout(() => isDeleting = true, pauseAfterType);
+      }
+    } else {
+      element.textContent = text.slice(0, index - 1);
+      index--;
+
+      if (index === 0) {
+        isDeleting = false;
+        setTimeout(() => {}, pauseAfterDelete);
+      }
+    }
+
+    setTimeout(typeEffect, isDeleting ? deleteSpeed : speed);
+  }
+
+  typeEffect();
+</script>
+
+</body>
+</html>
